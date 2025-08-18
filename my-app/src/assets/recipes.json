@@ -1,0 +1,216 @@
+[
+  {
+    "id": 1016,
+    "name": "Tagliatelle s houbovou omáčkou",
+    "categories": ["vegetariánské", "pasta"],
+    "timeMinutes": 30,
+    "servings": 2,
+    "diets": ["vegetariánská"],
+    "allergens": ["mléko", "lepek"],
+    "ingredients": [
+      { "id": 312, "amount": 50, "unit": "ml" },
+      { "id": 300, "amount": 150, "unit": "g" },
+      { "id": 227, "amount": 150, "unit": "g" }
+    ],
+    "instructions": "1. Orestuj houby. 2. Přidej smetanu a promíchej s uvařenými tagliatelle."
+  },
+  {
+    "id": 1017,
+    "name": "Losos na másle s citronem",
+    "categories": ["ryby"],
+    "timeMinutes": 25,
+    "servings": 2,
+    "diets": [],
+    "allergens": ["ryby", "mléko"],
+    "ingredients": [
+      { "id": 135, "amount": 200, "unit": "g" },
+      { "id": 206, "amount": 20, "unit": "g" },
+      { "id": 38, "amount": 2, "unit": "g" }
+    ],
+    "instructions": "1. Opeč lososa na másle. 2. Pokapej citronovou šťávou a podávej s přílohou."
+  },
+  {
+    "id": 1018,
+    "name": "Kuřecí stir-fry se zeleninou",
+    "categories": ["maso", "asijská kuchyně"],
+    "timeMinutes": 20,
+    "servings": 2,
+    "diets": [],
+    "allergens": ["sójové boby"],
+    "ingredients": [
+      { "id": 100, "amount": 200, "unit": "g" },
+      { "id": 207, "amount": 150, "unit": "g" },
+      { "id": 217, "amount": 150, "unit": "g" },
+      { "id": 322, "amount": 150, "unit": "g" }
+
+    ],
+    "instructions": "1. Orestuj kuřecí maso. 2. Přidej zeleninu a sójovou omáčku, restuj dalších 5 minut. Podávej s rýží basmati."
+  },
+  {
+    "id": 1019,
+    "name": "Veganské tofu stir-fry",
+    "categories": ["veganské", "asijská kuchyně"],
+    "timeMinutes": 20,
+    "servings": 2,
+    "diets": ["veganská"],
+    "allergens": ["sójové boby"],
+    "ingredients": [
+      { "id": 229, "amount": 150, "unit": "g" },
+      { "id": 207, "amount": 150, "unit": "g" },
+      { "id": 217, "amount": 150, "unit": "g" },
+      { "id": 322, "amount": 150, "unit": "g" }
+    ],
+    "instructions": "1. Orestuj tofu do zlatova. 2. Přidej zeleninu a restuj 5 minut, dochuť sójovou omáčkou."
+  },
+  {
+    "id": 1020,
+    "name": "Svíčková na smetaně",
+    "categories": ["maso", "česká kuchyně"],
+    "timeMinutes": 120,
+    "servings": 6,
+    "diets": [],
+    "allergens": ["mléko", "celer", "lepek"],
+    "ingredients": [
+      { "id": 302, "amount": 20, "unit": "g" },
+      { "id": 339, "amount": 600, "unit": "g" },
+      { "id": 136, "amount": 600, "unit": "g" },     
+      { "id": 304, "amount": 600, "unit": "g" }     
+    ],
+    "instructions": "1. Orestuj maso a zeleninu. 2. Přidej vývar, vař do měkka. 3. Rozmixuj zeleninu a přidej smetanu."
+  },
+  {
+    "id": 1021,
+    "name": "Veganská polévka z červené čočky",
+    "categories": ["veganské", "polévka"],
+    "timeMinutes": 30,
+    "servings": 4,
+    "diets": ["veganská"],
+    "allergens": [],
+    "ingredients": [
+      { "id": 34, "amount": 200, "unit": "g" },
+      { "id": 231, "amount": 5, "unit": "ml" },     
+      { "id": 105, "amount": 500, "unit": "g" }
+    ],
+    "instructions": "1. Orestuj cibuli. 2. Přidej čočku a vývar, vař 20 minut."
+  },
+  {
+    "id": 1022,
+    "name": "Grilovaný steak s pepřovou omáčkou",
+    "categories": ["maso"],
+    "timeMinutes": 25,
+    "servings": 2,
+    "diets": [],
+    "allergens": ["mléko"],
+    "ingredients": [
+      { "id": 339, "amount": 300, "unit": "g" },
+      { "id": 112, "amount": 30, "unit": "ml" }
+    ],
+    "instructions": "1. Opeč steak na pánvi nebo grilu. 2. Připrav pepřovou omáčku ze smetany a pepře."
+  },
+  {
+    "id": 1023,
+    "name": "Špagety aglio e olio",
+    "categories": ["pasta", "vegetariánské"],
+    "timeMinutes": 15,
+    "servings": 2,
+    "diets": ["vegetariánská"],
+    "allergens": ["lepek"],
+    "ingredients": [
+      { "id": 32, "amount": 200, "unit": "g" },
+      { "id": 329, "amount": 3, "unit": "stroužky" },
+      { "id": 325, "amount": 20, "unit": "ml" }
+    ],
+    "instructions": "1. Orestuj česnek na olivovém oleji. 2. Smíchej s uvařenými špagetami a petrželkou."
+  },
+  {
+    "id": 1024,
+    "name": "Bramborák",
+    "categories": ["česká kuchyně", "vegetariánské"],
+    "timeMinutes": 30,
+    "servings": 3,
+    "diets": ["vegetariánská"],
+    "allergens": ["vejce", "lepek"],
+    "ingredients": [
+      { "id": 232, "amount": 400, "unit": "g" },
+      { "id": 201, "amount": 2, "unit": "ks" },
+      { "id": 329, "amount": 3, "unit": "stroužky" },
+      { "id": 325, "amount": 20, "unit": "ml" }
+    ],
+    "instructions": "1. Nastrúhej brambory. 2. Přidej vejce, mouku a česnek, usmaž na pánvi."
+  },
+  {
+    "id": 1025,
+    "name": "Pho Bo",
+    "categories": ["asijská kuchyně", "polévka", "maso"],
+    "timeMinutes": 90,
+    "servings": 4,
+    "diets": [],
+    "allergens": ["ryby", "sójové boby"],
+    "ingredients": [
+      { "id": 136, "amount": 300, "unit": "ml" },
+      { "id": 139, "amount": 300, "unit": "g" },
+      { "id": 135, "amount": 200, "unit": "g" },
+      { "id": 208, "amount": 100, "unit": "g" }
+    ],
+    "instructions": "1. Připrav silný hovězí vývar s kořením. 2. Přidej nudle a maso, podávej s bylinkami."
+  },
+  {
+    "id": 1026,
+    "name": "Falafel s pita chlebem",
+    "categories": ["veganské", "blízký východ"],
+    "timeMinutes": 40,
+    "servings": 4,
+    "diets": ["veganská"],
+    "allergens": ["lepek", "sezam"],
+    "ingredients": [
+      { "id": 320, "amount": 250, "unit": "g" },
+      { "id": 216, "amount": 4, "unit": "ks" },
+      {"id": 325, "amount": 20, "unit": "ml" }
+    ],
+    "instructions": "1. Rozmixuj cizrnu s bylinkami, vytvaruj kuličky a osmaž. 2. Podávej v pita chlebu se zeleninou."
+  },
+  {
+    "id": 1027,
+    "name": "Quinoa salát s avokádem",
+    "categories": ["veganské", "salát"],
+    "timeMinutes": 20,
+    "servings": 2,
+    "diets": ["veganská"],
+    "allergens": [],
+    "ingredients": [
+      { "id": 242, "amount": 100, "unit": "g" },
+      { "id": 235, "amount": 150, "unit": "g" },
+      { "id": 241, "amount": 1, "unit": "ks" }
+    ],
+    "instructions": "1. Uvař quinou. 2. Smíchej s avokádem, rajčaty a olivovým olejem."
+  },
+  {
+    "id": 1028,
+    "name": "Smažený sýr s bramborami",
+    "categories": ["vegetariánské", "česká kuchyně"],
+    "timeMinutes": 30,
+    "servings": 2,
+    "diets": ["vegetariánská"],
+    "allergens": ["mléko", "lepek", "vejce"],
+    "ingredients": [
+      { "id": 341, "amount": 150, "unit": "g" },
+      { "id": 225, "amount": 200, "unit": "g" }
+    ],
+    "instructions": "1. Obal sýr v trojobalu. 2. Osmaž na pánvi a podávej s bramborami a tatarkou."
+  },
+  {
+    "id": 1029,
+    "name": "Španělská paella s mořskými plody",
+    "categories": ["ryby", "mořské plody", "rýže"],
+    "timeMinutes": 60,
+    "servings": 4,
+    "diets": [],
+    "allergens": ["korýši", "mlže", "ryby"],
+    "ingredients": [
+      { "id": 300, "amount": 200, "unit": "g" },
+      { "id": 228, "amount": 200, "unit": "g" },
+      { "id": 136, "amount": 200, "unit": "ml" }
+    ],
+    "instructions": "1. Orestuj mořské plody a rýži. 2. Přidej vývar a šafrán, vař do změknutí."
+  }
+]

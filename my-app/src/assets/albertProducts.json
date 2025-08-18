@@ -1,0 +1,19 @@
+[
+  { "id": 24, "name": "Jogurt jahodový", "category": "mléčné", "amount": "150","unit": "g", "price": 19 },
+  { "id": 25, "name": "Tvaroh", "category": "mléčné", "amount": "250", "unit": "g", "price": 29 },
+  { "id": 26, "name": "Máslové sušenky", "category": "sladkosti", "amount": "200 g", "price": 29 },
+  { "id": 27, "name": "Čokoládové tyčinky", "category": "sladkosti", "quantity": "50 g", "price": 19 },
+  { "id": 28, "name": "Housky", "category": "pečivo", "quantity": "4 ks", "price": 29 },
+  { "id": 29, "name": "Chléb světlý", "category": "pečivo", "quantity": "500 g", "price": 39 },
+  { "id": 30, "name": "Bageta s bylinkami", "category": "pečivo", "quantity": "250 g", "price": 34 },
+  { "id": 31, "name": "Rýže Basmati", "category": "obiloviny", "quantity": "1 kg", "price": 59 },
+  { "id": 32, "name": "Těstoviny Spaghetti", "category": "těstoviny", "quantity": "500 g", "price": 29 },
+  { "id": 33, "name": "Čočka zelená", "category": "luštěniny", "quantity": "500 g", "price": 49 },
+  { "id": 34, "name": "Cibule", "category": "zelenina", "quantity": "500 g", "price": 39 },
+  { "id": 35, "name": "Banány", "category": "ovoce", "quantity": "1 kg", "price": 49 },
+  { "id": 36, "name": "Jablka", "category": "ovoce", "quantity": "1 kg", "price": 39 },
+  { "id": 37, "name": "Hroznové víno", "category": "ovoce", "quantity": "500 g", "price": 79 },
+  { "id": 38, "name": "Citron", "category": "ovoce", "quantity": "1 ks", "price": 5 },
+  { "id": 39, "name": "Olivový olej", "category": "oleje", "quantity": "500 ml", "price": 139 },
+  { "id": 40, "name": "Hořčice", "category": "omáčky", "quantity": "250 g", "price": 49 }
+]

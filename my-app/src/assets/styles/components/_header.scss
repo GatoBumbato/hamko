@@ -1,0 +1,15 @@
+header {
+  font-weight: bold;
+  font-size: 0.6875rem;
+  width: 37px;
+  height: 37px;
+  background-color: $color-red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(45deg);
+
+  .txt {
+    transform: rotate(-45deg);
+  }
+}

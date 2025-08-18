@@ -1,0 +1,16 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: $font-family-base;
+  color: $color-black; // nebo jiná vhodná barva
+  background: $color-white; // pokud chcete bílé pozadí
+  font-weight: 400;
+  overflow-x: hidden;
+  font-size: 19px; // zvětší všechny fonty na dvojnásobek (běžně je 16px)
+
+}

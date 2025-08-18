@@ -1,0 +1,34 @@
+.buttons-row {
+  display: flex;
+  gap: 0.4rem;
+  padding-top: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  button {
+    font-size: 0.8rem;
+    height: 1rem;
+    border-radius: 0.625rem;
+    background-color: $color-gray;
+    border: none;
+    padding: 0.3 0.5rem;
+    cursor: pointer;
+    white-space: nowrap;
+    font-weight: 400;
+    transition: background-color 0.3s ease, color 0.3s ease;
+
+    &.hidden {
+      display: none;
+    }
+
+    &:hover {
+      background-color: darken($color-gray, 10%);
+    }
+
+    &.active {
+      background-color: $color-green;
+      color: white;
+    }
+  }
+}

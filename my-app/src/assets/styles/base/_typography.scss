@@ -1,0 +1,30 @@
+h1 {
+  font-weight: 300;
+  font-size: 2rem;
+  padding: 1.5rem 0 0;
+  margin: 0;
+  line-height: 1.2;
+}
+
+h2 {
+  font-size: 0.9rem;
+  color: $color-light-text;
+  margin: 0;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+span {
+  color: $color-light-text;
+}
+
+h3 {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  padding-top: 1rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}

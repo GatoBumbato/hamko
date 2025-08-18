@@ -1,0 +1,54 @@
+.show-recipes-container {
+  text-align: center;
+  margin: 1rem 0;
+
+  .show-recipes-btn {
+    padding: 12px 25px;
+    font-size: 1rem;
+    background-color: $color-green;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    &:hover:enabled {
+      background-color: darken($color-green, 10%);
+    }
+  }
+}
+
+.recipe-list-full {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  min-height: 80vh;
+  background-color: #f5f5f5;
+
+  .back-btn {
+    align-self: flex-start;
+    background-color: $color-green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+
+    &:hover {
+      background-color: darken($color-green, 10%);
+    }
+  }
+
+  .recipe-item {
+    background: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  }
+}
